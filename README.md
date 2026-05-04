@@ -19,7 +19,22 @@ I’m interested in junior data analyst, analytics associate, reporting analyst,
 
 ## 🚀 Featured Projects
 
+### [E-Commerce Revenue and Customer Behavior Analysis](https://github.com/damonkukreja/ecommerce-revenue-dashboard)
+
+Built an interactive Tableau dashboard to analyze revenue trends, product performance, customer behavior, and geographic distribution.
+
+- Analyzed 1M+ transactional records to identify revenue trends, product performance, and geographic sales patterns
+- Cleaned and transformed raw data using Python and Pandas, removing invalid transactions and engineering revenue and time-based features
+- Identified seasonal revenue spikes in Q4, indicating strong demand patterns
+- Highlighted revenue concentration in a single region, identifying potential expansion opportunities
+- Analyzed product-level revenue distribution to support data-driven decision-making
+
+**Tools:** Tableau, Python, Pandas
+
+---
+
 ### Query Performance Optimization
+
 Optimized analytical SQL queries over large historical datasets to improve reporting and analysis workflows.
 
 - Tuned joins, indexes, and materialized views to improve query efficiency
@@ -31,18 +46,8 @@ Optimized analytical SQL queries over large historical datasets to improve repor
 
 ---
 
-### E-Commerce Revenue and Product Performance Dashboard
-Built an interactive Tableau dashboard to analyze revenue trends, product performance, and geographic distribution.
-
-- Identified seasonal revenue spikes in Q4, indicating strong demand patterns
-- Highlighted revenue concentration in a single region, identifying potential expansion opportunities
-- Analyzed product-level revenue distribution to support data-driven decision-making
-
-**Tools:** Tableau, Python, Pandas
-
----
-
 ### Time-Series Data Cleaning and Reconstruction
+
 Cleaned and reconstructed large-scale time-series sensor data with missing values and outliers.
 
 - Handled missing readings, corrected anomalies, and restored temporal continuity
@@ -54,6 +59,7 @@ Cleaned and reconstructed large-scale time-series sensor data with missing value
 ---
 
 ### Yelp Academic Dataset Analysis
+
 Analyzed semi-structured review data using MongoDB, PostgreSQL, and Pandas.
 
 - Transformed nested JSON data with MongoDB aggregation pipelines and PostgreSQL JSON operators
