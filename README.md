@@ -13,7 +13,7 @@ I’m a Data Science undergraduate at UC Berkeley focused on data analysis, SQL,
 
 My projects emphasize cleaning and structuring data, optimizing analytical queries, building dashboards, and communicating insights in a way that supports business decision-making.
 
-I’m currently targeting junior data analyst, analytics associate, reporting analyst, marketing analyst, revenue analyst, and BI analyst roles.
+I’m interested in junior data analyst, analytics associate, reporting analyst, marketing analyst, revenue analyst, and BI analyst roles.
 
 ---
 
