@@ -1,87 +1,36 @@
-# Damon Kukreja | UC Berkeley Data Science
+# Damon Kukreja
 
-**Data Science undergraduate at UC Berkeley focused on SQL, data analysis, dashboards, and business-focused analytics.**  
-Interested in turning raw data into clear insights that support better decisions.
+**UC Berkeley Data Science graduate (B.A., August 2026) pursuing entry-level software engineering and backend development roles.**
 
-**Tech:** SQL • Python • Pandas • NumPy • Tableau • PostgreSQL • MongoDB • Matplotlib • Seaborn • Git
+I build Java/Spring Boot applications, REST APIs, and data-backed workflows. My recent independent project combines a Spring Boot backend, Angular frontend, PostgreSQL, and a local language model. My Berkeley coursework also includes SQL performance work and Python/ML projects.
 
----
+## Featured project
 
-## 👋 About Me
+### [Smart Irrigation Diagnostics Platform](https://github.com/damonkukreja/smart-irrigation-diagnostics)
 
-I’m a Data Science undergraduate at UC Berkeley focused on data analysis, SQL, dashboarding, and analytics workflows.
+An independent full-stack application for reviewing irrigation telemetry and running diagnostics.
 
-My projects emphasize cleaning and structuring data, optimizing analytical queries, building dashboards, and communicating insights in a way that supports business decision-making.
+- Built a Spring Boot REST API and Angular interface with PostgreSQL persistence for zones, telemetry, diagnostic runs, and findings.
+- Implemented deterministic Java rules for flow, pressure, and soil-moisture anomalies.
+- Added local Qwen explanations through Ollama while keeping anomaly classifications rule-based; diagnostics remain available if AI inference fails.
+- Added JUnit/Mockito tests for diagnostic behavior and API failure cases.
 
-I’m interested in junior data analyst, analytics associate, reporting analyst, marketing analyst, revenue analyst, and BI analyst roles.
+**Stack:** Java, Spring Boot, Angular, PostgreSQL, JPA/Hibernate, Ollama, JUnit, Mockito
 
----
+## Selected coursework
 
-## 🚀 Featured Projects
+- **[Query Performance Analysis and Optimization](https://github.com/damonkukreja/query-performance-tuning)** — Used PostgreSQL `EXPLAIN ANALYZE` to compare query plans and reduced execution time for one tested query from 4.867 s to 0.164 s using a materialized view.
+- **[Sensor Data Cleaning and Reconstruction](https://github.com/damonkukreja/sensor-data-analysis)** — Used SQL to detect sensor outliers and generate replacement records for missing 15-minute readings.
 
-### [E-Commerce Revenue and Customer Behavior Analysis](https://github.com/damonkukreja/ecommerce-revenue-dashboard)
+## Technical skills
 
-Built an interactive Tableau dashboard to analyze revenue trends, product performance, customer behavior, and geographic distribution.
+- **Languages:** Java, Python, SQL, C++
+- **Backend and frontend:** Spring Boot, REST APIs, JPA/Hibernate, Angular
+- **Data:** PostgreSQL, MongoDB, Pandas, NumPy
+- **Testing and tools:** JUnit, Mockito, Git, Ollama
+- **ML coursework:** PyTorch, scikit-learn
 
-- Analyzed 1M+ transactional records to identify revenue trends, product performance, and geographic sales patterns
-- Cleaned and transformed raw data using Python and Pandas, removing invalid transactions and engineering revenue and time-based features
-- Identified seasonal revenue spikes in Q4, indicating strong demand patterns
-- Highlighted revenue concentration in a single region, identifying potential expansion opportunities
-- Analyzed product-level revenue distribution to support data-driven decision-making
+## Contact
 
-**Tools:** Tableau, Python, Pandas
-
----
-
-### Query Performance Optimization
-
-Optimized analytical SQL queries over large historical datasets to improve reporting and analysis workflows.
-
-- Tuned joins, indexes, and materialized views to improve query efficiency
-- Reduced query runtime from **4.87s to 0.16s** — about a **97% improvement**
-- Used `EXPLAIN ANALYZE` to identify bottlenecks and evaluate query plans
-- Demonstrated SQL performance tuning and analytical workload optimization
-
-**Tools:** SQL
-
----
-
-### Time-Series Data Cleaning and Reconstruction
-
-Cleaned and reconstructed large-scale time-series sensor data with missing values and outliers.
-
-- Handled missing readings, corrected anomalies, and restored temporal continuity
-- Applied interpolation and outlier detection techniques to improve data reliability
-- Produced structured data suitable for downstream analytics and monitoring workflows
-
-**Tools:** SQL, Python, Pandas, NumPy
-
----
-
-### Yelp Academic Dataset Analysis
-
-Analyzed semi-structured review data using MongoDB, PostgreSQL, and Pandas.
-
-- Transformed nested JSON data with MongoDB aggregation pipelines and PostgreSQL JSON operators
-- Structured review data for sentiment and trend analysis
-- Improved accessibility of semi-structured data for downstream analytics workflows
-
-**Tools:** Python, Pandas, MongoDB, PostgreSQL
-
----
-
-## 🧰 Skills
-
-**Languages:** Python, SQL  
-**Data Analysis:** Pandas, NumPy  
-**Visualization:** Tableau, Matplotlib, Seaborn  
-**Databases:** PostgreSQL, MongoDB  
-**Analytics Concepts:** Data Cleaning, ETL, Query Optimization, Data Modeling, Dashboarding  
-**Tools:** Git
-
----
-
-## 📫 Contact
-
-📧 **Email:** damonkukreja@berkeley.edu  
-🔗 **LinkedIn:** https://linkedin.com/in/damon-kukreja
+- [LinkedIn](https://linkedin.com/in/damon-kukreja)
+- damonkukreja@berkeley.edu
